@@ -1,0 +1,14 @@
+C:\Users\Longxabong\Downloads\DES_WinForms\DES_WinForms\bin\Debug\net6.0-windows\DES_WinForms.exe
+C:\Users\Longxabong\Downloads\DES_WinForms\DES_WinForms\bin\Debug\net6.0-windows\DES_WinForms.deps.json
+C:\Users\Longxabong\Downloads\DES_WinForms\DES_WinForms\bin\Debug\net6.0-windows\DES_WinForms.runtimeconfig.json
+C:\Users\Longxabong\Downloads\DES_WinForms\DES_WinForms\bin\Debug\net6.0-windows\DES_WinForms.dll
+C:\Users\Longxabong\Downloads\DES_WinForms\DES_WinForms\bin\Debug\net6.0-windows\DES_WinForms.pdb
+C:\Users\Longxabong\Downloads\DES_WinForms\DES_WinForms\obj\Debug\net6.0-windows\DES_WinForms.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Longxabong\Downloads\DES_WinForms\DES_WinForms\obj\Debug\net6.0-windows\DES_WinForms.AssemblyInfoInputs.cache
+C:\Users\Longxabong\Downloads\DES_WinForms\DES_WinForms\obj\Debug\net6.0-windows\DES_WinForms.AssemblyInfo.cs
+C:\Users\Longxabong\Downloads\DES_WinForms\DES_WinForms\obj\Debug\net6.0-windows\DES_WinForms.csproj.CoreCompileInputs.cache
+C:\Users\Longxabong\Downloads\DES_WinForms\DES_WinForms\obj\Debug\net6.0-windows\DES_WinForms.dll
+C:\Users\Longxabong\Downloads\DES_WinForms\DES_WinForms\obj\Debug\net6.0-windows\refint\DES_WinForms.dll
+C:\Users\Longxabong\Downloads\DES_WinForms\DES_WinForms\obj\Debug\net6.0-windows\DES_WinForms.pdb
+C:\Users\Longxabong\Downloads\DES_WinForms\DES_WinForms\obj\Debug\net6.0-windows\DES_WinForms.genruntimeconfig.cache
+C:\Users\Longxabong\Downloads\DES_WinForms\DES_WinForms\obj\Debug\net6.0-windows\ref\DES_WinForms.dll
